@@ -80,11 +80,17 @@ shorter periods in it, and a day to see its sets.
 
 - **The figures:** this week's push-ups against last week's, days in a row with a set, the shares of full range and
   straight back over the last seven days, your biggest set, and all your push-ups.
-- **Day by Day:** push-ups per day, form, and push-up time. Form and push-up time are averaged over the seven days up
+- **Day by Day:** push-ups per day, each day's bar split into its sets; form, beside the share of reps that didn't get
+  to the floor or back up; tempo (how long you take lowering, pausing at the bottom and pushing up); and a dot for
+  each set at the time of day you did it, bigger for more push-ups. Form and tempo are averaged over the seven days up
   to each day.
-- **Within a Set:** form and push-up time by rep number, so you can see how your first reps compare with your last.
+- **Week by Week:** push-ups per week, and your biggest set each week.
+- **Within a Set:** form, tempo, and the rest at the top before each rep, by rep number, so you can see how your first
+  reps compare with your last. The rest is the middle value over your sets, so one merged set's long gap doesn't skew
+  it.
 
-Hover over a chart to see its values.
+Hover over a chart to see its values. On the time-of-day chart, that's each set's start, its push-ups, and the rest
+since the set before.
 
 <!-- Screenshot: the Progress tab, the list grouped by week with a week opened, beside the dashboard -->
 
@@ -187,7 +193,8 @@ followed half reps where the nearer one didn't.
   - **Moving:** from leaving the bottom to the top, leaving out a pause on the floor.
   - **Whole way up:** from the deepest point to the top, with the pause included.
 
-  It changes the times in the panel and the Progress tab.
+  It changes the times in the panel and in a set's reps on the Progress tab. The Progress tab's tempo charts show
+  each part of a rep on its own, so they don't depend on it.
 - **Default:** Moving.
 - **When to change it:** pick Whole way up if you pause at the bottom on purpose and want the pause counted.
 
