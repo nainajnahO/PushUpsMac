@@ -357,7 +357,7 @@ struct ProgressPage: View {
             if selection.count == 1, let set = sets.first(where: { selection.contains($0.id) }) {
                 SetDetail(set: set, metric: metric)
             } else {
-                TrainingView(training: Training(sets.map(\.past), metric: metric))
+                TrainingView(training: Training(sets.map(\.past)))
             }
         }
         .alert("Couldn't Change the History", isPresented: Binding { failure != nil } set: { if !$0 { failure = nil } }) {
